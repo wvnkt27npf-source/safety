@@ -1,0 +1,7 @@
+{
+    "auto_enabled": true,
+    "auto_interval": "daily",
+    "auto_time": "02:00",
+    "max_backups": 10,
+    "last_auto_backup": "2026-03-26 15:21:33"
+}

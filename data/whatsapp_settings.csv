@@ -1,0 +1,4 @@
+id,provider,api_url,api_token,instance_id,is_active,auto_class_reminder,class_reminder_minutes,auto_exam_reminder,auto_payment_confirm,auto_enrollment_confirm,created_at
+16aa2010,ultramsg,https://api.ultramsg.com/instance163011/messages/chat,vp41poy1xfvo3d9b,instance163011,true,true,15,true,true,true,"2026-02-28 10:29:04"
+137eaf65,ultramsg,https://api.ultramsg.com/instance163011/messages/chat,vp41poy1xfvo3d9b,instance163011,false,,,,,,"2026-02-28 10:29:23"
+761e2821,ultramsg,https://api.ultramsg.com/instance163011/messages/chat,vp41poy1xfvo3d9b,instance163011,true,,,,,,"2026-02-28 10:29:41"

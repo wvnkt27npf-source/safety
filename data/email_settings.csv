@@ -1,0 +1,2 @@
+id,smtp_host,smtp_port,smtp_user,smtp_password,from_email,from_name,is_active,enable_welcome,enable_enrollment,enable_exam_result,enable_certificate,created_at
+es1,smtp.gmail.com,587,,,,,false,true,true,true,true,"2026-02-21 18:00:02"
